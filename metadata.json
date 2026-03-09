@@ -1,0 +1,5 @@
+{
+  "name": "AI Studio Toolkit",
+  "description": "A multi-tool app featuring Video Scraping, AI Chat, Image Generation, Video Animation, and Live Voice.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
